@@ -1,0 +1,11 @@
+student_id,study_hours,quiz_score,attention_span,learning_method,distractions,pre_test,post_test
+1,2,50,30,visual,phone,40,50
+2,4,65,45,auditory,none,55,65
+3,1,45,25,visual,music,38,45
+4,6,80,60,kinesthetic,none,70,80
+5,5,75,55,visual,phone,65,75
+6,3,55,35,auditory,music,48,55
+7,7,85,65,visual,none,72,85
+8,2,48,28,visual,phone,35,48
+9,4,68,50,kinesthetic,none,60,68
+10,6,78,58,auditory,music,68,78

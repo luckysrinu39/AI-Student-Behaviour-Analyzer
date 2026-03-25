@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Register | AI Study Analyzer</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body class="ai-bg">
+
+<div class="overlay">
+
+<div class="auth-card">
+
+<h2>Create Student Account</h2>
+<p class="subtitle">Join AI Study Analyzer Platform</p>
+
+<form method="POST">
+
+<div class="input-group">
+<input type="text"
+name="name"
+placeholder="Full Name"
+required>
+</div>
+
+<div class="input-group">
+<input type="email"
+name="email"
+placeholder="Email Address"
+required>
+</div>
+
+<div class="input-group">
+<input type="password"
+name="password"
+placeholder="Create Password"
+required>
+</div>
+
+<button class="btn">Register</button>
+
+</form>
+
+<p class="auth-link">
+
+Already Registered?
+
+<a href="/login">Login Here</a>
+
+</p>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard | AI Study Analyzer</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body class="ai-bg">
+
+<div class="overlay">
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+<div class="logo">
+⚙️ AI Study Behaviour System
+</div>
+
+<div class="nav-right">
+
+<span class="welcome-text">Admin : {{ username }}</span>
+
+<a href="/dashboard" class="admin-btn">Student Panel</a>
+
+<a href="/logout" class="logout-btn">Logout</a>
+
+</div>
+
+</div>
+
+
+<div class="main-container">
+
+<h1 class="dashboard-title">
+Admin Control Panel
+</h1>
+
+
+<!-- ADMIN FEATURES -->
+
+<div class="milestones">
+
+<div class="milestone-card">
+
+<h3>Dataset Management</h3>
+
+<p>
+Admin can manage and update the student behaviour dataset.
+</p>
+
+</div>
+
+
+<div class="milestone-card">
+
+<h3>Model Retraining</h3>
+
+<p>
+Retrain the machine learning model using updated data.
+</p>
+
+</div>
+
+
+<div class="milestone-card">
+
+<h3>System Monitoring</h3>
+
+<p>
+Monitor behaviour prediction and recommendation system.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- RETRAIN MODEL CARD -->
+
+<div class="glass-card">
+
+<h2>Retrain Machine Learning Model</h2>
+
+<p>
+Click the button below to retrain the clustering model using the latest dataset.
+</p>
+
+<form action="/retrain" method="POST">
+
+<button class="analyze-btn">
+Retrain Model
+</button>
+
+</form>
+
+</div>
+
+
+{% if message %}
+
+<div class="result-section">
+
+<div class="result-card">
+
+<h2>{{ message }}</h2>
+
+<p>
+The machine learning model has been retrained successfully using the updated dataset.
+</p>
+
+</div>
+
+</div>
+
+{% endif %}
+
+
+<!-- SYSTEM INFORMATION -->
+
+<div class="glass-card">
+
+<h2>System Information</h2>
+
+<p>
+<b>Machine Learning Algorithm:</b> KMeans Clustering
+</p>
+
+<p>
+<b>Features Used:</b> Study Hours, Break Time, Break Time, Focus Score, Consistency
+</p>
+
+<p>
+<b>Recommendation Engine:</b> Behaviour-based personalized study advice
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
